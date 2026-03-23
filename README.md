@@ -8,7 +8,7 @@
 
 * 🔭 I am a Telecommunication Systems student from Almería, Spain 🇪🇸.
 * 🚀 Founder of Batalla Espacial app.
-* 📫 How to reach me: **galindo.diego.y3f@student.ucv.ro**
+* 📫 How to reach me: **...**
 
 ### 🛠️ Tech Stack
 ![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=mathworks&logoColor=white)
